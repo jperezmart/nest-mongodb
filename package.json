@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@changesets/changelog-github": "^1.0.0",
-    "@changesets/cli": "^3.0.1",
+    "@changesets/cli": "^3.1.0",
     "@jperezmart/prettier-config": "catalog:",
     "@jperezmart/typescript-config": "catalog:",
     "prettier": "catalog:",
